@@ -203,3 +203,14 @@ main .node .sub{margin:0 auto 14px}
 
 .node .resbox .res{background:linear-gradient(rgba(127,127,127,.06),rgba(127,127,127,.06)),#fff;position:relative;z-index:1}
 .node .resbox h2{position:relative;z-index:1}
+
+/* problem pages: comparison tables */
+.np-tablewrap{margin:14px 0 8px;max-width:100%;position:relative;z-index:1;background:var(--bg)}
+table.np-table{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.5;text-align:left;border:1px solid var(--line)}
+table.np-table caption.np-cap{caption-side:top;text-align:left;font-size:13px;color:var(--gray);padding:0 0 8px}
+table.np-table th{background:var(--card-bg);font-family:var(--font-head);font-weight:600;color:var(--onyx)}
+table.np-table th,table.np-table td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+table.np-table tbody tr:last-child td{border-bottom:none}
+
+/* keep tables on the problem pages inside the screen on phones */
+@media (max-width:768px){table.np-fit{min-width:0 !important;width:100% !important;table-layout:auto}table.np-fit th,table.np-fit td{overflow-wrap:anywhere;word-break:normal}}
